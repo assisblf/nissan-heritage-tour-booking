@@ -1,35 +1,6 @@
 [
   {
     "title": "1月見学会【Heritage Collection Tour in Jan.】",
-    "vacancy": 2,
-    "capacity": 40,
-    "modelType": "EVENT_SCHEME",
-    "waitingList": false,
-    "full": false,
-    "passwordProtected": false,
-    "start": "2027-01-13 14:00",
-    "end": "2027-01-13 15:30",
-    "allDay": false,
-    "color": "#4A67A5",
-    "url": "/reserve/nissan-heritage-tour/4906188?selected_slot=99860693",
-    "submit": true,
-    "meta": {
-      "merchant": {
-        "id": "nissan-heritage-tour"
-      },
-      "resource": {
-        "id": "4906188"
-      }
-    },
-    "classNames": [],
-    "params": {
-      "selectedSlot": 99860693,
-      "selectedDate": null
-    },
-    "is_registered_waiting_list": false
-  },
-  {
-    "title": "1月見学会【Heritage Collection Tour in Jan.】",
     "vacancy": 5,
     "capacity": 45,
     "modelType": "EVENT_SCHEME",
@@ -88,7 +59,7 @@
   },
   {
     "title": "1月見学会【Heritage Collection Tour in Jan.】",
-    "vacancy": 18,
+    "vacancy": 16,
     "capacity": 40,
     "modelType": "EVENT_SCHEME",
     "waitingList": false,
@@ -117,7 +88,7 @@
   },
   {
     "title": "1月見学会【Heritage Collection Tour in Jan.】",
-    "vacancy": 23,
+    "vacancy": 21,
     "capacity": 40,
     "modelType": "EVENT_SCHEME",
     "waitingList": false,
