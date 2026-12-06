@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "title": "12月見学会【Heritage Collection Tour in Dec.】",
+    "vacancy": 5,
+    "capacity": 42,
+    "modelType": "EVENT_SCHEME",
+    "waitingList": false,
+    "full": false,
+    "passwordProtected": false,
+    "start": "2026-12-17 14:00",
+    "end": "2026-12-17 15:30",
+    "allDay": false,
+    "color": "#4A67A5",
+    "url": "/reserve/nissan-heritage-tour/3667343?selected_slot=99074133",
+    "submit": true,
+    "meta": {
+      "merchant": {
+        "id": "nissan-heritage-tour"
+      },
+      "resource": {
+        "id": "3667343"
+      }
+    },
+    "classNames": [],
+    "params": {
+      "selectedSlot": 99074133,
+      "selectedDate": null
+    },
+    "is_registered_waiting_list": false
+  }
+]
